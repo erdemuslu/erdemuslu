@@ -31,7 +31,7 @@ accessibility and code quality.
 I run a spec-driven, multi-tool AI workflow (**23 open-source skills** synced across Claude Code, Cursor, Codex, Antigravity & Cline via [`ai-workflow`](https://github.com/erdemuslu/ai-workflow)):
 
 ```text
-doc ─► frame (.ai/decisions.md) ─► spec (.ai/spec.md)
+frame (.ai/decisions.md) ─► spec (.ai/spec.md)
    ─► implement ─► review ─► side-effects ─► commit ─► pr
 ```
 
