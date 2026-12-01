@@ -21,9 +21,9 @@ accessibility and code quality.
 
 | | Project | Description |
 | --- | --- | --- |
+| 🤖 | [**ai-workflow**](https://github.com/erdemuslu/ai-workflow) | Multi-tool AI agent skills & 0-to-1 engineering workflow (23 skills) — Claude Code, Cursor, Codex, Antigravity, Cline |
 | 🎬 | [**kura**](https://github.com/erdemuslu/kura) | Local-first media archive with a LAN remote — Rust (Axum, SQLite) + React, in Tauri v2 |
 | 🌐 | [**erdemuslu.com**](https://github.com/erdemuslu/erdemuslucom) | My personal site & blog — Next.js, TypeScript, Tailwind |
-| 🚲 | [**bicycle-in-izmir**](https://github.com/erdemuslu/bicycle-in-izmir) | Live occupancy dashboard for İzmir's bike stations — Vue |
 | 📚 | [**react-uzerine**](https://github.com/erdemuslu/react-uzerine) | Turkish React lessons — notes and runnable examples |
 
 ## ✍️ Latest Writing
@@ -35,8 +35,14 @@ accessibility and code quality.
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=erdemuslu&show_icons=true&hide_rank=true" alt="Erdem's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erdemuslu&layout=compact&langs_count=8" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=erdemuslu&theme=github_dark" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=erdemuslu&theme=default" alt="Erdem's GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=erdemuslu&theme=github_dark" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=erdemuslu&theme=default" alt="Top languages" />
+  </picture>
 </div>
 
 ## 📫 Reach Me
