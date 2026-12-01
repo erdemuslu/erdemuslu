@@ -7,7 +7,7 @@ user-focused products across e-commerce, SaaS and logistics — from frontend
 architecture to leading engineering teams. I care about performance,
 accessibility and code quality.
 
-🧭 **Now** — Frontend Lead @ HubX · exploring AI-native development workflows
+🧭 **Now** — Frontend Lead @ HubX · building AI-native engineering workflows
 
 ## 🛠️ Tech Stack
 
@@ -26,24 +26,20 @@ accessibility and code quality.
 | 🌐 | [**erdemuslu.com**](https://github.com/erdemuslu/erdemuslucom) | My personal site & blog — Next.js, TypeScript, Tailwind |
 | 📚 | [**react-uzerine**](https://github.com/erdemuslu/react-uzerine) | Turkish React lessons — notes and runnable examples |
 
+## ⚙️ How I Build
+
+I run a spec-driven, multi-tool AI workflow (**23 open-source skills** synced across Claude Code, Cursor, Codex, Antigravity & Cline via [`ai-workflow`](https://github.com/erdemuslu/ai-workflow)):
+
+```text
+doc ─► frame (.ai/decisions.md) ─► spec (.ai/spec.md)
+   ─► implement ─► review ─► side-effects ─► commit ─► pr
+```
+
 ## ✍️ Latest Writing
 
 - [useEffectEvent — what it is, how to use it](https://erdemuslu.medium.com/useeffectevent-nedir-nas%C4%B1l-kullan%C4%B1l%C4%B1r-c5585095ed73)
 - [Managing UI with the `<Activity />` component](https://erdemuslu.medium.com/activity-bile%C5%9Feni-ile-aray%C3%BCz-y%C3%B6netimi-ed5b8e38e9dd)
 - → all on [Medium](https://medium.com/@erdemuslu)
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=erdemuslu&theme=github_dark" />
-    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=erdemuslu&theme=default" alt="Erdem's GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=erdemuslu&theme=github_dark" />
-    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=erdemuslu&theme=default" alt="Top languages" />
-  </picture>
-</div>
 
 ## 📫 Reach Me
 
