@@ -22,6 +22,7 @@ accessibility and code quality.
 | | Project | Description |
 | --- | --- | --- |
 | 🤖 | [**ai-workflow**](https://github.com/erdemuslu/ai-workflow) | Multi-tool AI agent skills & 0-to-1 engineering workflow (22 skills) — Claude Code, Cursor, Codex, Antigravity, Cline |
+| ✅ | [**todo-bar**](https://github.com/erdemuslu/todo-bar) | A tiny macOS menu bar todo app for Obsidian-style markdown lists — Swift, AppKit |
 | 🎬 | [**kura**](https://github.com/erdemuslu/kura) | Local-first media archive with a LAN remote — Rust (Axum, SQLite) + React, in Tauri v2 |
 | 🌐 | [**erdemuslu.com**](https://github.com/erdemuslu/erdemuslucom) | My personal site & blog — Next.js, TypeScript, Tailwind |
 | 📚 | [**react-uzerine**](https://github.com/erdemuslu/react-uzerine) | Turkish React lessons — notes and runnable examples |
